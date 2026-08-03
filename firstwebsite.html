@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Kleng Vai Sex</title>
+
+</head>
+
+
+<body style="min-height:100vh;">
+
+    <h1>Website rg sex</h1>
+
+
+    <p>Mii Zei srek tha chue nas chue nas:</p>
+
+    <input type="number" id="income">
+
+
+    <p>Ah pozz Jenh Terk:</p>
+
+    <input type="number" id="expense">
+
+
+    <br><br>
+
+    <button onclick="calculate()">Jui tt Ort</button>
+
+
+    <h2 id="result"></h2>
+
+
+
+    <script>
+
+        function calculate() {
+
+            let Zei_Hek_Jerng = Number(document.getElementById("income").value);
+
+            let Pozz_Nhok_jol = Number(document.getElementById("expense").value);
+
+
+            let budget = Zei_Hek_Jerng - Pozz_Nhok_jol;
+
+
+            document.getElementById("result").innerHTML =
+            "Money left: $" + budget;
+
+        }
+
+    </script>
+
+
+
+    <footer style="
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+        background: #f0f0f0;
+    ">
+
+        © 2026 Created by Reaksa DDCAKE
+
+    </footer>
+
+
+</body>
+
+</html>
